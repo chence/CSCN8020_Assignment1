@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Runtime logs
+*.log
+!logs/sample_execution.log
+
+# Temporary and cache files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+tmp/
+temp/
+cache/
+
+.history
+
+images/*
