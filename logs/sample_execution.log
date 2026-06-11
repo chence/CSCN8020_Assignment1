@@ -1,0 +1,26 @@
+2026-06-11 18:39:20 | INFO | Standard Value Iteration started | gamma=0.9 theta=1e-06
+2026-06-11 18:39:20 | INFO | VI iteration=1 delta=10.00000000
+2026-06-11 18:39:20 | INFO | VI iteration=2 delta=9.00000000
+2026-06-11 18:39:20 | INFO | VI iteration=3 delta=8.10000000
+2026-06-11 18:39:20 | INFO | VI iteration=4 delta=7.29000000
+2026-06-11 18:39:20 | INFO | VI iteration=5 delta=6.56100000
+2026-06-11 18:39:20 | INFO | Standard Value Iteration finished | iterations=9 time=0.000924
+2026-06-11 18:39:20 | INFO | In-Place Value Iteration started | gamma=0.9 theta=1e-06
+2026-06-11 18:39:20 | INFO | In-place VI iteration=1 delta=10.00000000
+2026-06-11 18:39:20 | INFO | In-place VI iteration=2 delta=9.00000000
+2026-06-11 18:39:20 | INFO | In-place VI iteration=3 delta=8.10000000
+2026-06-11 18:39:20 | INFO | In-place VI iteration=4 delta=7.29000000
+2026-06-11 18:39:20 | INFO | In-place VI iteration=5 delta=6.56100000
+2026-06-11 18:39:20 | INFO | In-Place Value Iteration finished | iterations=9 time=0.000787
+2026-06-11 18:39:20 | INFO | Off-policy Monte Carlo started | gamma=0.9 episodes=50000
+2026-06-11 18:39:20 | INFO | MC episode=1 length=87
+2026-06-11 18:39:20 | INFO | MC episode=2 length=100
+2026-06-11 18:39:20 | INFO | MC episode=3 length=24
+2026-06-11 18:39:20 | INFO | MC episode=4 length=79
+2026-06-11 18:39:20 | INFO | MC episode=5 length=49
+2026-06-11 18:39:25 | INFO | MC episode=10000 length=91
+2026-06-11 18:39:30 | INFO | MC episode=20000 length=48
+2026-06-11 18:39:34 | INFO | MC episode=30000 length=90
+2026-06-11 18:39:39 | INFO | MC episode=40000 length=100
+2026-06-11 18:39:43 | INFO | MC episode=50000 length=100
+2026-06-11 18:39:43 | INFO | Off-policy Monte Carlo finished | episodes=50000 time=23.052816
